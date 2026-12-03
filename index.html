@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Foodie | Online Food Ordering</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="logo" href="#">🍔 Foodie</a><nav><a href="#home">Home</a><a href="#menu">Menu</a><a href="#about">About</a><a href="#contact">Contact</a></nav><button id="cartButton">🛒 Cart <b id="cartCount">0</b></button></header>
+<section class="hero" id="home"><div><small>FRESH • TASTY • DELIVERED</small><h1>Good food.<br><span>Good mood.</span></h1><p>Order your favourite meals online. Freshly prepared and delivered with care.</p><a class="btn" href="#menu">Explore Menu</a></div><div class="hero-icon">🍕</div></section>
+<section class="section" id="menu"><div class="heading"><div><small>OUR MENU</small><h2>Popular dishes</h2></div><p>Choose something delicious</p></div><div class="filters" id="filters"><button class="active" data-category="All">All</button><button data-category="Pizza">Pizza</button><button data-category="Burger">Burger</button><button data-category="South Indian">South Indian</button><button data-category="Drinks">Drinks</button></div><div class="grid" id="foodGrid"></div></section>
+<section class="about" id="about"><div><small>WHY CHOOSE US?</small><h2>Made fresh, served fast.</h2><p>Simple ordering, quality ingredients and food that makes your day better.</p></div><span>🥗</span></section>
+<section class="contact" id="contact"><small>GET IN TOUCH</small><h2>Have a question?</h2><p>Email: hello@foodie.example | Phone: 98765 43210</p></section>
+<footer>© 2026 Foodie. Student mini project – Online Food Ordering Website.</footer>
+<aside class="cart" id="cartPanel"><div class="cart-head"><h2>Your Cart</h2><button id="closeCart">✕</button></div><div id="cartItems" class="cart-items"><p class="empty">Your cart is empty.</p></div><div class="cart-foot"><div class="total"><span>Total</span><b id="cartTotal">₹0</b></div><button class="btn checkout" id="checkoutButton">Place Order</button><p>Demo checkout only. No real payment is collected.</p></div></aside><div class="overlay" id="overlay"></div><div class="toast" id="toast"></div>
+<script src="script.js"></script></body></html>
